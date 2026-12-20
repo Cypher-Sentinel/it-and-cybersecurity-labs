@@ -54,3 +54,20 @@ Centro Universitário SENAC.
 Desenvolver continuamente meus conhecimentos técnicos e compartilhar minha evolução profissional nas áreas de Infraestrutura de TI, Redes de Computadores e Segurança Cibernética.
 
 ⭐ Obrigado pela visita ao meu portfólio!
+
+
+
+## 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="45" alt="Windows"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" alt="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="45" alt="Ubuntu"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vmware/vmware-original.svg" width="45" alt="VMware"/>
+</p>
+
+**Operating Systems:** Windows and Linux.
+
+**Linux Distributions:** Kali Linux, Kali Purple, Ubuntu, Parrot Home Edition and Parrot Security.
+
+**Virtualization:** VMware Workstation Pro.
