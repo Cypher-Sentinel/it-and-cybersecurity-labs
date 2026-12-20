@@ -1,4 +1,4 @@
-# Virtualization Labs | Laboratórios de Virtualização 💻
+# Virtualization Labs 💻
 
 ## 🇺🇸 English
 
