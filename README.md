@@ -57,6 +57,7 @@ Desenvolver continuamente meus conhecimentos técnicos e compartilhar minha evol
 
 
 
+
 ## 🛠️ Technologies & Tools
 
 <p align="left">
@@ -67,6 +68,10 @@ Desenvolver continuamente meus conhecimentos técnicos e compartilhar minha evol
 </p>
 
 **Operating Systems:** Windows and Linux.
+
+**Linux Distributions:** Kali Linux, Kali Purple, Ubuntu, Parrot Home Edition and Parrot Security.
+
+**Virtualization:** VMware Workstation Pro.
 
 **Linux Distributions:** Kali Linux, Kali Purple, Ubuntu, Parrot Home Edition and Parrot Security.
 
