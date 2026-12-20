@@ -1,3 +1,5 @@
+# Networking Labs 🌐
+
 ## 🇺🇸 English
 
 This folder contains my studies and hands-on practices related to Computer Networks.
@@ -15,7 +17,7 @@ This folder contains my studies and hands-on practices related to Computer Netwo
 
 To develop practical knowledge of IT infrastructure and computer networks.
 
-# Networking Labs | Laboratórios de Redes 🌐
+# Laboratórios de Redes 🌐
 
 ## 🇧🇷 Português
 
