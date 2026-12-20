@@ -1,5 +1,8 @@
 # it-and-cybersecurity-labs
 Information Technology and Cybersecurity Portfolio.
+
+## 🇺🇸 English
+
 Hello! Welcome to My Information Technology and Cybersecurity Portfolio! 👋💻
 I am a Cybersecurity Technology student at Centro Universitário SENAC (SENAC University Center).
 
@@ -27,6 +30,7 @@ To continuously develop my technical skills and share my professional growth in 
 
 ⭐ Thank you for visiting my portfolio!
 
+## 🇧🇷 Português
 
 Olá! Seja bem-vindo ao meu portfólio de Tecnologia da Informação e Cibersegurança! 👋💻
 Sou estudante de Tecnologia em Segurança Cibernética pelo Centro Universitário SENAC.
