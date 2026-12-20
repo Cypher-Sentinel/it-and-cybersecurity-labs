@@ -60,18 +60,15 @@ Desenvolver continuamente meus conhecimentos técnicos e compartilhar minha evol
 
 ## 🛠️ Technologies & Tools
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="45" alt="Windows"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="45" alt="Ubuntu"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vmware/vmware-original.svg" width="45" alt="VMware"/>
-</p>
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Parrot OS](https://img.shields.io/badge/Parrot_OS-15AABF?style=for-the-badge&logo=linux&logoColor=white)
 
 **Operating Systems:** Windows and Linux.
-
-**Linux Distributions:** Kali Linux, Kali Purple, Ubuntu, Parrot Home Edition and Parrot Security.
-
-**Virtualization:** VMware Workstation Pro.
 
 **Linux Distributions:** Kali Linux, Kali Purple, Ubuntu, Parrot Home Edition and Parrot Security.
 
